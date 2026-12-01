@@ -1,0 +1,283 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+section{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(
+        135deg,rgb(184, 192, 242),rgb(142, 180, 232)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.total-area{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 550px;
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.image-box{
+    width: 400px;
+    height: 160px;
+    background-image: url(./image_819edaff.jpg);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.text-area{
+    height: 320px;
+    width: 350px;
+    background-color: white;
+    text-align: center;
+    position: relative;
+    top: -60px;
+    padding-top: 60px;
+}
+
+.profile-picture{
+    width: 150px;
+    height: 150px;
+    background-image: url(./Hasni.jpg);
+    background-size: cover;
+    position: absolute;
+    z-index: 3;
+    border-radius: 50%;
+    margin-top: 70px;
+    border: 5px solid rgb(255, 255, 255);
+
+}
+
+.sub{
+    margin-bottom: 20px;
+}
+
+
+.status-icons{
+    width: 320px;
+    height: 60px;
+    
+    display: flex;
+    justify-content: space-around;
+    vertical-align: super;
+    margin-left: 20px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    position: relative;
+    bottom: -10px;
+}
+
+.icon-f{
+    width: 20px;
+    height: 20px;
+    background-size: cover;
+    background-image: url(./graduate-svgrepo-com.svg);
+    margin-left: 13px;
+    
+    
+}
+
+.status-icons{
+
+}
+
+.icon-s{
+    width: 20px;
+    height: 20px;
+    background-size: cover;
+    background-image: url(./code-svgrepo-com.svg);
+    margin-left: 19px;
+}
+
+.icon-t{
+    width: 20px;
+    height: 20px;
+    background-size: cover;
+    background-image: url(./lightning-svgrepo-com.svg);
+    margin-left: 41px;
+}
+
+.icon-fo{
+    width: 20px;
+    height: 20px;
+    background-size: cover;
+    background-image: url(./book-svgrepo-com.svg);
+    margin-left: 30px;
+}
+
+.web-learner{
+    margin-left: 20px;
+}
+
+.button{
+    display: flex;
+    justify-content: space-evenly;
+    
+    margin-bottom: 10px;
+    vertical-align: middle;
+}
+
+.but-o{
+    width: 150px;
+    height: 32px;
+    background-color: #0b6cf0;
+    border-style: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.8s, box-shadow 0.8s, opacity 0.15s;
+    gap: 4px;
+}
+
+.but-o:hover{
+    background-color: #0a3d83;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0,0.2);
+}
+
+.but-o:active{
+    opacity: 0.8;
+}
+
+.but-t{
+    width: 150px;
+    height: 32px;
+    background-color: white;
+    border-color: #0b6cf0;
+    border-style: solid;
+    border-radius: 10px;
+    color: rgb(1, 1, 101);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s, box-shadow 0.8s, opacity 0.15s, color 0.8s;
+    gap: 4px;
+    text-decoration: none;
+}
+
+.but-t:hover{
+    background-color: #1953a3;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0,0.2);
+    color: white;
+    border-style: none;
+    
+}
+
+.but-t:hover .img{
+    filter: brightness(0) invert(1);
+}
+
+
+
+.but-t:active{
+    opacity: 0.8;
+}
+
+.img{
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+}
+
+.social{
+    width: 350px;
+    height: 38px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+    bottom: -8px;
+    
+}
+
+.github, .linkedin, .insta, .whatsapp{
+    transition: transform 0.4s;
+}
+
+.github:hover, .linkedin:hover, .insta:hover, .whatsapp:hover{
+    transform: scale(1.2);
+}
+
+.github{
+    height: 40px;
+    width: 40px;
+    background-image: url(./github-svgrepo-com\ \(1\).svg);
+    background-size: cover;
+}
+
+.linkedin{
+    height: 40px;
+    width: 40px;
+    background-image: url(./linkedin-svgrepo-com\ \(1\).svg);
+    margin-left: 20px;
+    background-size: cover;
+}
+
+.insta{
+    height: 40px;
+    width: 40px;
+    background-image: url(./insta-svgrepo-com.svg);
+    margin-left: 20px;
+    background-size: cover;
+}
+
+.whatsapp{
+    height: 30px;
+    width: 30px;
+    background-image: url(./whatsapp-svgrepo-com.svg);
+    margin-left: 20px;
+    background-size: cover;
+}
+
+.line{
+    margin-bottom: 5px;
+}
+
+.student:hover, .web-learner:hover, .electronics:hover, .always-learning:hover{
+    transform: scale(1.2);
+    border-style: none;
+    backface-visibility: hidden;
+}
+
+.student, .web-learner, .electronics, .always-learning{
+    transition: transform 0.4s;
+    line-height: 14px;
+}
+
+label, .bdy{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: small;
+}
+
+label{
+    line-height: 2px;
+    font-family: ;
+}
+
+.quote{
+    width: 100%;
+    height: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+
+
