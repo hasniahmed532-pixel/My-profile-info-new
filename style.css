@@ -2,6 +2,7 @@
     padding: 0%;
     margin: 0%;
     box-sizing: border-box;
+    
 }
 
 section{
@@ -60,7 +61,14 @@ section{
 }
 
 .sub{
-    margin-bottom: 20px;
+    margin-bottom: 10px;
+    position: relative;
+    top: -10px;
+}
+
+.title{
+    font-family: Kenia;
+    font-size: 20px;
 }
 
 
@@ -260,7 +268,7 @@ section{
 }
 
 label, .bdy{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: Roboto;
     font-size: small;
 }
 
@@ -278,6 +286,9 @@ a{
     text-decoration: none;
 }
 
+body{
+    font-family: Kenia;
+}
 
 
 
